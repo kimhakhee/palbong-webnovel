@@ -2,6 +2,7 @@
   "id": "./",
   "name": "팔봉초 웹소설",
   "short_name": "팔봉초 웹소설",
+  "description": "이리팔봉초등학교 도서관 웹소설 플랫폼",
   "lang": "ko",
   "start_url": "./",
   "scope": "./",

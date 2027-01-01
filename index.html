@@ -62,7 +62,7 @@ nav{gap:20px}nav button{font-size:14px;padding:7px 0 9px}
 #auth{margin-left:10px;flex-shrink:0}#auth button{font-size:13px;padding:7px 11px}
 .hero.empty{background:linear-gradient(105deg,#102835 15%,#165a56);min-height:215px}.hero.empty div{width:90%}
 .hero.empty a{display:inline-block;padding:7px 14px;border-radius:4px;font-weight:bold}
-.hero.empty:after{content:"W";font:900 280px/1 Arial;color:#ffffff0b;position:absolute;right:5%;z-index:-1;transform:rotate(-12deg)}
+.hero.empty:after{content:"P";font:900 280px/1 Arial;color:#ffffff0b;position:absolute;right:5%;z-index:-1;transform:rotate(-12deg)}
 .proof:not([src]){display:none}.proof{max-width:100%;height:auto;width:170px}.side:disabled{display:none}
 .frame.single{grid-template-columns:1fr}
 @media(max-width:760px){.head{flex-wrap:wrap}.head input{order:3;width:100%;margin-top:8px;max-width:none}.head #auth{margin-left:auto}.hero.empty{min-height:154px}.hero.empty a{margin-top:8px}.hero.empty:after{font-size:150px}}
@@ -96,7 +96,7 @@ body:has(#question[open]) #progress{display:none}
 
 <header><div><div class="row between head"><button class="logo" data-a="home"><b>P</b>팔봉초 웹소설</button><div class="searchBox"><input id="search" type="search" placeholder="작품명 또는 필명 검색" aria-label="작품명 또는 필명 검색"><button type="button" id="findBtn" data-a="search" aria-label="검색"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg></button></div><div id="auth"></div></div><nav></nav></div></header>
 <main>작품을 불러오고 있어요…</main><footer>웹소설 작품은 인터넷에 공개됩니다.</footer>
-<div id="progress" role="progressbar" aria-label="불러오는 중"></div><dialog id="question" aria-labelledby="questionText"><form method="dialog"><p id="questionText"></p><textarea id="answer" aria-labelledby="questionText" rows="3"></textarea><div class="row"><button value="cancel" autofocus>취소</button><button value="ok" class="on">확인</button></div></form></dialog><div id="toast" role="status"></div><script>window.PALBONG={endpoint:"https://script.google.com/macros/s/AKfycbzaEgoTIWg8D_w92P5tZ8qjMv7H5Lr0_PD4LLkCsS_a7nwDlGUJgEqOozsx71h7VPJo/exec",redirect:"https://kimhakhee.github.io/palbong-webnovel/",clientId:"1096586225229-dr8fken6qaelj1opgik8n7i69anmrdd9.apps.googleusercontent.com",policy:"팔봉초 웹소설은 현재 로그인 시험 중입니다. Gmail 주소로 권한을 확인하며, 작가로 등록하면 주소와 필명을 저장합니다. 승인된 작품과 필명은 인터넷에 공개됩니다. 실명과 연락처를 원고에 쓰지 마세요. 삭제 문의는 이리팔봉초등학교 도서관으로 해 주세요."}</script><script>
+<div id="progress" role="progressbar" aria-label="불러오는 중"></div><dialog id="question" aria-labelledby="questionText"><form method="dialog"><p id="questionText"></p><textarea id="answer" aria-labelledby="questionText" rows="3"></textarea><div class="row"><button value="cancel" autofocus>취소</button><button value="ok" class="on">확인</button></div></form></dialog><div id="toast" role="status"></div><script>window.PALBONG={"endpoint":"https://script.google.com/macros/s/AKfycbzaEgoTIWg8D_w92P5tZ8qjMv7H5Lr0_PD4LLkCsS_a7nwDlGUJgEqOozsx71h7VPJo/exec","redirect":"https://kimhakhee.github.io/palbong-webnovel/","clientId":"1096586225229-dr8fken6qaelj1opgik8n7i69anmrdd9.apps.googleusercontent.com","policy":"팔봉초 웹소설은 현재 로그인 시험 중입니다. Gmail 주소로 권한을 확인하며, 작가로 등록하면 주소와 필명을 저장합니다. 승인된 작품과 필명은 인터넷에 공개됩니다. 실명과 연락처를 원고에 쓰지 마세요. 삭제 문의는 이리팔봉초등학교 도서관으로 해 주세요."}</script><script>
 
 const cfg=window.PALBONG||{}
 const storage={
